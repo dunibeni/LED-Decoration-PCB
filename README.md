@@ -26,3 +26,9 @@ This is a small 10*10cm Christmas tree ornament with 10 Led and Sam Altman in th
 - 1x 50 ohm potentionmeter
 - 1x 1uf and 1x 0.01 capacitor
 - 1x 2-pin connector
+
+---
+
+## JLCPCB
+
+<img width="1920" height="708" alt="JLCPCB" src="https://github.com/user-attachments/assets/d6a350da-0b1d-4f4b-a917-f555764078ce" />
